@@ -25,7 +25,7 @@
 				list.forEach(function(item){
 					var li = document.createElement('li');
 					var a = document.createElement('a');
-					a.href = '../problem.html?name=' + encodeURIComponent(item.name);
+					a.href = 'exercise_data.html?name=' + encodeURIComponent(item.name);
 					a.textContent = item.title;
 					li.appendChild(a);
 					if (item.category) {
